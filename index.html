@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a100c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Monkey">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Central de gestão Monkey: clientes, estoque, vendas e financeiro.">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<title>Monkey • Gestão Integrada</title>
+<script src="./core.js" defer></script>
+<script src="./vault.js" defer></script>
+<script src="./ui.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a href="#dashboard" class="brand" aria-label="Monkey Gestão, ir para o início"><span class="brand-mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="44" height="44"></span><span>Monkey<span class="brand-sub">Gestão integrada</span></span></a>
+<nav id="nav" aria-label="Navegação principal"></nav>
+<div class="side-bottom"><span class="signal"></span><span id="local-status">Dados neste dispositivo</span></div>
+</aside>
+<main class="main" id="main-content">
+<header class="top-bar">
+<div class="page-identity"><button type="button" id="page-back" class="header-button" data-action="navigate" data-id="dashboard" aria-label="Voltar" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><span class="mobile-mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="44" height="44"></span><h1 id="page-title">Início</h1></div>
+<div class="header-actions"><span id="current-date" class="date-label"></span><button type="button" class="header-button header-settings" data-action="navigate" data-id="settings" aria-label="Ajustes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.9 5.3L10.4 2.7L13.6 2.7L14.1 5.3L15.3 5.8L17.4 4.3L19.7 6.6L18.2 8.7L18.7 9.9L21.3 10.4L21.3 13.6L18.7 14.1L18.2 15.3L19.7 17.4L17.4 19.7L15.3 18.2L14.1 18.7L13.6 21.3L10.4 21.3L9.9 18.7L8.7 18.2L6.6 19.7L4.3 17.4L5.8 15.3L5.3 14.1L2.7 13.6L2.7 10.4L5.3 9.9L5.8 8.7L4.3 6.6L6.6 4.3L8.7 5.8Z"/><circle cx="12" cy="12" r="2.8"/></svg></button></div>
+</header>
+<section id="view"></section>
+<footer class="footer"><span>Monkey Gestão Integrada</span><span>Armazenamento local · Backup disponível</span></footer>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="icon-button" id="dialog-close" aria-label="Fechar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="dialog-alert" class="notice error" role="alert" hidden></div><div id="dialog-body"></div></dialog>
+<div role="status" aria-live="polite" id="toast"></div>
+<noscript>Ative o JavaScript para utilizar o sistema.</noscript>
+</body>
+</html>

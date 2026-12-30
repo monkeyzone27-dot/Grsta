@@ -1,0 +1,28 @@
+sync request GET 127.0.0.1
+sync request PUT 127.0.0.1
+sync request GET 127.0.0.1
+sync request GET 127.0.0.1
+sync request GET 127.0.0.1
+sync request GET 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request GET 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request GET 127.0.0.1
+sync request GET 127.0.0.1
+sync request OPTIONS 127.0.0.1
+sync request GET 127.0.0.1
+sync request PUT 127.0.0.1
+sync request PUT 127.0.0.1
+sync request GET 127.0.0.1
+----------------------------------------------------------------------
+Ran 5 tests in 2.544s
+
+OK
